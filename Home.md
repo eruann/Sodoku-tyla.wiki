@@ -36,6 +36,7 @@ El profesor presento la siguiente estrategia de resolución:
 
 ## Adicionales
 Modo "muerte subita" : Solo pueden cometerse X cantidad de errores, luego de esos el juego termina 
+
 Modo "Contrarreloj" : Agrega un contador de tiempo para saber cuanto se tardo en resolver el sudoku
 
 ## Pendientes
